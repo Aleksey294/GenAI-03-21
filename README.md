@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ## Использование
 
 ```bash
-python summarizer.py
+python main.py
 ```
 
 Программа выводит:
